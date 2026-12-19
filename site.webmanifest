@@ -1,0 +1,15 @@
+{
+  "name": "記憶星海 · 大肥魚",
+  "short_name": "記憶星海",
+  "description": "大肥魚的記憶原子星圖",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#03060d",
+  "theme_color": "#070d1c",
+  "icons": [
+    { "src": "./favicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./favicon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

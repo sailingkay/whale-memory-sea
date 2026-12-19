@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 記憶星海 favicon：深海藍底、一粒發光的主星（記憶原子）、金色與紫色的小星 -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="36%" r="78%">
+      <stop offset="0" stop-color="#142a57"/>
+      <stop offset=".55" stop-color="#0a1730"/>
+      <stop offset="1" stop-color="#040812"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#58c4ff" stop-opacity=".55"/>
+      <stop offset=".55" stop-color="#58c4ff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#58c4ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="star" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".48" stop-color="#bfe6ff"/>
+      <stop offset="1" stop-color="#58c4ff"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe9a8"/>
+      <stop offset="1" stop-color="#ffd166"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="none" stroke="#7fb8ff" stroke-opacity=".22" stroke-width="1.5"/>
+  <circle cx="32" cy="33" r="27" fill="url(#halo)"/>
+  <path d="M32 8.5 C33.5 22.5 38.5 27.5 53 32 C38.5 36.5 33.5 41.5 32 55.5 C30.5 41.5 25.5 36.5 11 32 C25.5 27.5 30.5 22.5 32 8.5 Z" fill="url(#star)"/>
+  <circle cx="47.5" cy="16.5" r="4.4" fill="url(#gold)"/>
+  <circle cx="16" cy="48.5" r="2.3" fill="#c792ea"/>
+</svg>
